@@ -1,0 +1,10 @@
+target/
+node_modules/
+dist/
+app-run/
+.angular/
+.env
+*.log
+demo.txt
+.idea/
+.vscode/

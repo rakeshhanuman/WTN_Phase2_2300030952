@@ -1,0 +1,6 @@
+- src/: source code
+- app/: components
+- assets: static files (the `public/` folder in current versions)
+- angular.json: build configuration
+- package.json: dependencies and scripts
+- main.ts: bootstraps the root component

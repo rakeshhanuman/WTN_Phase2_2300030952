@@ -1,0 +1,16 @@
+com\eventpulse\event\dto\EventDtos$EventRequest.class
+com\eventpulse\event\dto\EventDtos$CategoryRequest.class
+com\eventpulse\event\entity\EventCategory.class
+com\eventpulse\event\repository\EventRepository.class
+com\eventpulse\event\EventServiceApplication.class
+com\eventpulse\event\dto\EventDtos$CategoryResponse.class
+com\eventpulse\event\dto\EventDtos$SeatChangeRequest.class
+com\eventpulse\event\config\DataInitializer.class
+com\eventpulse\event\service\EventCatalogService.class
+com\eventpulse\event\config\SecurityConfig.class
+com\eventpulse\event\dto\EventDtos$EventResponse.class
+com\eventpulse\event\dto\EventDtos.class
+com\eventpulse\event\controller\EventController.class
+com\eventpulse\event\entity\EventStatus.class
+com\eventpulse\event\entity\EventEntity.class
+com\eventpulse\event\repository\EventCategoryRepository.class

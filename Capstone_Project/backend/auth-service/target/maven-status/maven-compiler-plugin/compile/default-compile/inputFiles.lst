@@ -1,0 +1,8 @@
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\AuthServiceApplication.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\config\DataInitializer.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\config\SecurityConfig.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\controller\AuthController.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\dto\AuthDtos.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\entity\UserAccount.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\repository\UserAccountRepository.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\auth-service\src\main\java\com\eventpulse\auth\service\AuthService.java

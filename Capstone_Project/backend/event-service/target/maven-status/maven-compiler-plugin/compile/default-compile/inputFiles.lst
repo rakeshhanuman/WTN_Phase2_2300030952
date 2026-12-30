@@ -1,0 +1,11 @@
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\config\DataInitializer.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\config\SecurityConfig.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\controller\EventController.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\dto\EventDtos.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\entity\EventCategory.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\entity\EventEntity.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\entity\EventStatus.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\EventServiceApplication.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\repository\EventCategoryRepository.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\repository\EventRepository.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\event-service\src\main\java\com\eventpulse\event\service\EventCatalogService.java

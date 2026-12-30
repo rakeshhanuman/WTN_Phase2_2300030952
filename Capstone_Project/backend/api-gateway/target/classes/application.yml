@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+
+app:
+  services:
+    auth-url: ${AUTH_SERVICE_URL:http://localhost:8081}
+    event-url: ${EVENT_SERVICE_URL:http://localhost:8082}
+    organizer-url: ${ORGANIZER_SERVICE_URL:http://localhost:8083}
+    ticket-url: ${TICKET_SERVICE_URL:http://localhost:8084}
+    payment-url: ${PAYMENT_SERVICE_URL:http://localhost:8085}
+    checkin-url: ${CHECKIN_SERVICE_URL:http://localhost:8086}
+    notification-url: ${NOTIFICATION_SERVICE_URL:http://localhost:8087}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

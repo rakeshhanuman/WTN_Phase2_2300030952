@@ -1,0 +1,10 @@
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\config\SecurityConfig.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\controller\OrganizerController.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\dto\OrganizerDtos.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\entity\EventMetricSnapshot.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\entity\OrganizerProfile.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\kafka\OrganizerEventListener.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\OrganizerServiceApplication.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\repository\EventMetricSnapshotRepository.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\repository\OrganizerProfileRepository.java
+C:\Users\Admin\Desktop\CAPSTONE-WIPRO\backend\organizer-service\src\main\java\com\eventpulse\organizer\service\OrganizerReportService.java

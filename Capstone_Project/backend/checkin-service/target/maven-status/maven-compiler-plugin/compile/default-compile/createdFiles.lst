@@ -1,0 +1,9 @@
+com\eventpulse\checkin\service\CheckInService$ScanRequest.class
+com\eventpulse\checkin\CheckInServiceApplication.class
+com\eventpulse\checkin\entity\CheckInRecord.class
+com\eventpulse\checkin\controller\CheckInController.class
+com\eventpulse\checkin\service\CheckInService$CheckInStats.class
+com\eventpulse\checkin\repository\CheckInRepository.class
+com\eventpulse\checkin\service\CheckInService$1.class
+com\eventpulse\checkin\service\CheckInService.class
+com\eventpulse\checkin\config\SecurityConfig.class

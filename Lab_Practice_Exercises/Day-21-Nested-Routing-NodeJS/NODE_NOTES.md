@@ -1,0 +1,5 @@
+- Modules: files that export and import code (`import` / `export`)
+- npm: installs packages listed in package.json
+- Buffer: raw bytes in memory
+- Stream: processes data in chunks
+- File system: `node:fs` reads and writes files

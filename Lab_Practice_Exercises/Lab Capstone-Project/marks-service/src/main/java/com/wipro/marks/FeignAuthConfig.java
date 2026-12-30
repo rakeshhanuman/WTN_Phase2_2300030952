@@ -1,0 +1,22 @@
+package com.wipro.marks;
+
+import java.util.*;
+import feign.RequestInterceptor;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.web.context.request.RequestContextHolder;
+import org.springframework.web.context.request.ServletRequestAttributes;
+
+@Configuration
+public class FeignAuthConfig {
+    // Forward the caller's token to the next service
+    @Bean
+    RequestInterceptor forwardToken() {
+        return template -> {
+            if (RequestContextHolder.getRequestAttributes() instanceof ServletRequestAttributes a) {
+                String auth = a.getRequest().getHeader("Authorization");
+                if (auth != null) template.header("Authorization", auth);
+            }
+        };
+    }
+}

@@ -1,0 +1,182 @@
+{
+  "info": {
+    "name": "Day 10 via gateway",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create courses",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/courses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Java\", \"instructor\": \"Mr. Kumar\", \"credits\": 4}"
+        }
+      }
+    },
+    {
+      "name": "List courses",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/courses",
+        "header": []
+      }
+    },
+    {
+      "name": "Get courses",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Update courses",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Java\", \"instructor\": \"Mr. Kumar\", \"credits\": 4}"
+        }
+      }
+    },
+    {
+      "name": "Delete courses",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/courses/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Create students",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\": \"Asha\", \"department\": \"CSE\", \"email\": \"asha@example.com\", \"courseId\": 1}"
+        }
+      }
+    },
+    {
+      "name": "List students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students",
+        "header": []
+      }
+    },
+    {
+      "name": "Get students",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/students/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Update students",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/students/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\": \"Asha\", \"department\": \"CSE\", \"email\": \"asha@example.com\", \"courseId\": 1}"
+        }
+      }
+    },
+    {
+      "name": "Delete students",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/students/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Create marks",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/api/marks",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentId\": 1, \"courseId\": 1, \"score\": 85}"
+        }
+      }
+    },
+    {
+      "name": "List marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/marks",
+        "header": []
+      }
+    },
+    {
+      "name": "Get marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Update marks",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentId\": 1, \"courseId\": 1, \"score\": 85}"
+        }
+      }
+    },
+    {
+      "name": "Delete marks",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:8080/api/marks/1",
+        "header": []
+      }
+    }
+  ]
+}

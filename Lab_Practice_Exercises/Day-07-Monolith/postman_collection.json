@@ -1,0 +1,84 @@
+{
+  "info": {
+    "name": "Day 7",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Department",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/departments",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"CSE\"}"
+        }
+      }
+    },
+    {
+      "name": "Course",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/courses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Java\", \"departmentId\": 1}"
+        }
+      }
+    },
+    {
+      "name": "Student",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"Asha\", \"departmentId\": 1}"
+        }
+      }
+    },
+    {
+      "name": "Marks",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/marks",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentId\": 1, \"courseId\": 1, \"score\": 88}"
+        }
+      }
+    },
+    {
+      "name": "All marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/marks",
+        "header": []
+      }
+    }
+  ]
+}

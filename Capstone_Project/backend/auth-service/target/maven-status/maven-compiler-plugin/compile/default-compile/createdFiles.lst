@@ -1,0 +1,12 @@
+com\eventpulse\auth\dto\AuthDtos$UserProfile.class
+com\eventpulse\auth\dto\AuthDtos$AuthResponse.class
+com\eventpulse\auth\dto\AuthDtos$LoginRequest.class
+com\eventpulse\auth\service\AuthService.class
+com\eventpulse\auth\repository\UserAccountRepository.class
+com\eventpulse\auth\dto\AuthDtos$RegisterRequest.class
+com\eventpulse\auth\dto\AuthDtos.class
+com\eventpulse\auth\AuthServiceApplication.class
+com\eventpulse\auth\config\SecurityConfig.class
+com\eventpulse\auth\config\DataInitializer.class
+com\eventpulse\auth\controller\AuthController.class
+com\eventpulse\auth\entity\UserAccount.class

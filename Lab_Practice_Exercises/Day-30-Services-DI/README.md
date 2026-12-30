@@ -1,0 +1,21 @@
+# Day 30 - Services and Dependency Injection
+
+## Exercises covered
+- StudentService with five methods, injected into StudentComponent
+
+## How to run
+This folder holds the `src` code. Create the Angular project once, then copy it in (run inside this folder):
+```bash
+npx -y @angular/cli@20 new app-run --defaults --skip-git --zoneless=false
+rm -rf app-run/src/app
+cp -r src/. app-run/src/
+cd app-run
+npx ng serve -o
+```
+On Windows use Git Bash. `app-run/` is ignored by git.
+
+## Screenshots to add in `screenshots/`
+- [ ] List
+- [ ] Add
+- [ ] Update
+- [ ] Delete

@@ -1,0 +1,16 @@
+com\eventpulse\organizer\controller\OrganizerController.class
+com\eventpulse\organizer\dto\OrganizerDtos.class
+com\eventpulse\organizer\service\OrganizerReportService$1.class
+com\eventpulse\organizer\dto\OrganizerDtos$ProfileUpdateRequest.class
+com\eventpulse\organizer\service\OrganizerReportService$2.class
+com\eventpulse\organizer\config\SecurityConfig.class
+com\eventpulse\organizer\repository\EventMetricSnapshotRepository.class
+com\eventpulse\organizer\dto\OrganizerDtos$EventReport.class
+com\eventpulse\organizer\dto\OrganizerDtos$EventBreakdownRow.class
+com\eventpulse\organizer\entity\OrganizerProfile.class
+com\eventpulse\organizer\OrganizerServiceApplication.class
+com\eventpulse\organizer\entity\EventMetricSnapshot.class
+com\eventpulse\organizer\repository\OrganizerProfileRepository.class
+com\eventpulse\organizer\service\OrganizerReportService.class
+com\eventpulse\organizer\dto\OrganizerDtos$DashboardSummary.class
+com\eventpulse\organizer\kafka\OrganizerEventListener.class

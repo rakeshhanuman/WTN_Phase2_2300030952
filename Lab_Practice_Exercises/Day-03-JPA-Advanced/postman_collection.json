@@ -1,0 +1,123 @@
+{
+  "info": {
+    "name": "Day 3",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create with address",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/students",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"studentName\": \"Asha Rao\", \"department\": \"CSE\", \"email\": \"asha@example.com\", \"marks\": 82, \"address\": {\"city\": \"Pune\"}}"
+        }
+      }
+    },
+    {
+      "name": "Add department",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/advanced/departments",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\": \"CSE\"}"
+        }
+      }
+    },
+    {
+      "name": "Add course",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8080/advanced/courses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Java\"}"
+        }
+      }
+    },
+    {
+      "name": "Assign department",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/advanced/students/1/department/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Enrol",
+      "request": {
+        "method": "PUT",
+        "url": "http://localhost:8080/advanced/students/1/courses/1",
+        "header": []
+      }
+    },
+    {
+      "name": "Page sort by name",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/page?sortBy=studentName",
+        "header": []
+      }
+    },
+    {
+      "name": "Sort by marks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/page?sortBy=marks",
+        "header": []
+      }
+    },
+    {
+      "name": "Department page",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/department/CSE?page=0&size=5",
+        "header": []
+      }
+    },
+    {
+      "name": "JPQL range",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/marks?min=50&max=90",
+        "header": []
+      }
+    },
+    {
+      "name": "JPQL course",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/course/Java",
+        "header": []
+      }
+    },
+    {
+      "name": "Averages",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8080/advanced/averages",
+        "header": []
+      }
+    }
+  ]
+}
